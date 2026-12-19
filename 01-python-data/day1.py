@@ -17,3 +17,10 @@ to_kPa = np_array * 100
 print(f"To kPa:{to_kPa}")
 print(f"mean:{np_array.mean()}")
 print(f"max:{np_array.max()}")
+
+threshold = 4.0
+is_alarm = threshold <= np_array
+print(is_alarm)
+result = np_array[is_alarm]
+print(result)
+print(f"Sum of masked:{len(result)}")
