@@ -43,3 +43,5 @@ lower_bound = pd_mean - 2 * pd_std
 upper_bound = pd_mean + 2 * pd_std
 filered = (df["pressure"] < lower_bound) | (df["pressure"] > upper_bound)
 print(df[['pressure','timestamp']][filered].head(5))
+
+df.to_csv("sensor_data.csv",index=False)
