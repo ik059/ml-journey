@@ -96,17 +96,17 @@ plt.savefig("Rooling.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 copied_pressure_sensor = df["pressure"].copy()
-copied_pressure_sensor.iloc[300:319] = np.nan
+copied_pressure_sensor.iloc[300:320] = np.nan
 print(f"Number of is NaN: {copied_pressure_sensor.isna().sum()}")
-copied_pressure_sensor = copied_pressure_sensor.dropna()
+#copied_pressure_sensor = copied_pressure_sensor.dropna()
 print(f"Length after drop NA: {len(copied_pressure_sensor)}")
-before_rows_around_the_gap = copied_pressure_sensor.iloc[298:301]
-after_rows_around_the_gap = copied_pressure_sensor.iloc[318:321]
+before_rows_around_the_gap = copied_pressure_sensor.iloc[298:302]
+after_rows_around_the_gap = copied_pressure_sensor.iloc[318:322]
 print("Before rows around the Gap: ")
 print(before_rows_around_the_gap)
 print("After rows arounf the Gap: ")
 print(after_rows_around_the_gap)
 with_ffill = copied_pressure_sensor.ffill()
 with_interpolate = copied_pressure_sensor.interpolate()
-print(with_ffill.iloc[300:319])
-print(with_interpolate.iloc[300:319])
+print(with_ffill.iloc[300:320])
+print(with_interpolate.iloc[300:320])
