@@ -104,7 +104,7 @@ before_rows_around_the_gap = copied_pressure_sensor.iloc[298:302]
 after_rows_around_the_gap = copied_pressure_sensor.iloc[318:322]
 print("Before rows around the Gap: ")
 print(before_rows_around_the_gap)
-print("After rows arounf the Gap: ")
+print("After rows around the Gap: ")
 print(after_rows_around_the_gap)
 with_ffill = copied_pressure_sensor.ffill()
 with_interpolate = copied_pressure_sensor.interpolate()
